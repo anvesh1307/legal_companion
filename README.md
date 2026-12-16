@@ -31,4 +31,4 @@ Architecture Overview
        RRF Merge (top 120) -> Sec 101->103 Rule -> CrossEncoder Rerank (top 12)
                  |
                  +---> Auditable Source Table (Gradio UI)
-                 +---> Groq API (openai/gpt-oss-120b) -> 5-Part Legal Summary
+                 +---> Groq API (openai/gpt-oss-120b) -> 5-Part Legal Summary'''
