@@ -1,0 +1,17 @@
+# Secrets & Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Large Vector DB / Model Caches (rebuildable from bns_chunks.json)
+chroma_db/
+*.sqlite3
+.huggingface/
+.cache/
+
+
+.DS_Store
+Thumbs.db
+.vscode/
